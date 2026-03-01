@@ -1,0 +1,131 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    color: white;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+input, button {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 8px;
+    border: none;
+}
+
+button {
+    cursor: pointer;
+    background: #ff9800;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.task {
+    background: white;
+    color: black;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+.completed {
+    text-decoration: line-through;
+    background: #c8e6c9;
+}
+
+.progress-bar {
+    background: #ddd;
+    height: 20px;
+    border-radius: 10px;
+}
+
+#progressFill {
+    height: 100%;
+    width: 0%;
+    background: #4caf50;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.quote-box, .timer {
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        width: 100%;
+    }
+}
+/* Overlay background */
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.4s ease;
+    z-index: 10000;
+}
+
+/* Show popup */
+.popup-overlay.show {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Popup Box */
+.popup-box {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    width: 300px;
+    transform: scale(0.7);
+    transition: 0.4s ease;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+.popup-overlay.show .popup-box {
+    transform: scale(1);
+}
+
+/* Image */
+.popup-box img {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+/* Button */
+.popup-box button {
+    margin-top: 15px;
+    padding: 8px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: white;
+    color: #764ba2;
+    font-weight: bold;
+}

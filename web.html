@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>StudyBloom</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📚 StudyBloom</h1>
+    <p class="tagline">Plan Smart. Study Smart. Succeed Smart.</p>
+
+    <div class="input-section">
+        <input type="text" id="subject" placeholder="Subject Name">
+        <input type="number" id="hours" placeholder="Study Hours">
+        <input type="date" id="deadline">
+        <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <div class="progress-section">
+        <h3>Progress</h3>
+        <div class="progress-bar">
+            <div id="progressFill"></div>
+        </div>
+        <p id="progressText">0% Completed</p>
+    </div>
+
+    <h3>🔥 Study Streak: <span id="streak">0</span> days</h3>
+
+    <div id="taskList"></div>
+
+    <div class="quote-box">
+        <p id="quote">Click for motivation!</p>
+        <button onclick="generateQuote()">New Quote</button>
+    </div>
+
+    <div class="timer">
+        <h3>⏳ Pomodoro Timer</h3>
+        <h2 id="time">1:00</h2>
+        <button onclick="startTimer()">Start</button>
+        <button onclick="pauseTimer()">Pause</button>
+        <button onclick="resetTimer()">Reset</button>
+    </div>  <!-- ✅ CLOSED PROPERLY -->
+<!-- Download Button -->
+<button id="downloadBtn">📂 Download Study Report</button>
+</div>
+<!-- Center Popup Modal -->
+<div id="popupOverlay" class="popup-overlay">
+    <div class="popup-box">
+        <img id="popupImage" src="" alt="icon">
+        <h2 id="popupTitle"></h2>
+        <p id="popupMessage"></p>
+        <button onclick="closePopup()">OK</button>
+    </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
